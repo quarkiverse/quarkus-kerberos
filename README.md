@@ -21,6 +21,18 @@ To get started, add the dependency:
 
 For more details, check the complete [documentation](https://quarkiverse.github.io/quarkiverse-docs/quarkus-kerberos/dev/index.html).
 
+## Compatibility
+
+Quarkus Kerberos provides different version streams:
+
+| Quarkus           | Quarkus OIDC Proxy |
+|-------------------|--------------------|
+| >=3.40.x, < 4.x   | 2.5.0              |
+
+Currently, while it remains an experimental extension, it uses a minor version to differentiate between different streams.
+
+Use the latest version of the corresponding stream, [the list of versions is available on Maven Central](https://search.maven.org/artifact/io.quarkiverse.kerberos/quarkus-kerberos).
+
 ## Contributors ✨
 
 Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/docs/en/emoji-key)):

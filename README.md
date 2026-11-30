@@ -28,6 +28,7 @@ Quarkus Kerberos provides different version streams:
 | Quarkus           | Quarkus OIDC Proxy |
 |-------------------|--------------------|
 | >=3.40.x, < 4.x   | 2.5.0              |
+| >=4.x             | >=3.0.0            |
 
 Currently, while it remains an experimental extension, it uses a minor version to differentiate between different streams.
 
